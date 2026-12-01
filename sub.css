@@ -1,0 +1,38 @@
+/* centraliza tudo */
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 200px;
+  background-color: aqua;
+}
+
+/* card do projeto */
+.card {
+  width: 550px;
+  margin: auto;
+  padding: 20px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+/* imagem */
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* imagem do trello menor */
+.trello-img {
+  width: 80%;
+}
+
+/* botões */
+button {
+  margin: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+ h1 {
+  margin-top: -70px;
+}

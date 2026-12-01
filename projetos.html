@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="description" content="Projetos, estudos e experimentos de desenvolvimento de sistemas.">
+  <title>Projetos | Portfólio de tecnologia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="Portfólio — página inicial"><span class="brand-mark">P<span>.</span></span><span class="brand-name">PORTFÓLIO<span>TECNOLOGIA &amp; IDEIAS</span></span></a><button class="theme-toggle" type="button" aria-label="Ir para o modo escuro" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">IR PARA MODO ESCURO</span></button><button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button><nav class="main-nav" id="main-nav" aria-label="Navegação principal"><a class="nav-link" href="index.html">Início</a><a class="nav-link" href="projetos.html">Projetos</a><a class="nav-link" href="sobre.html">Sobre</a><a class="nav-contact" href="contato.html">Vamos conversar <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="conteudo">
+    <section class="page-hero section-wrap">
+      <div class="section-kicker"><span>01</span><span class="kicker-rule"></span><span>IDEIAS QUE VIRAM EXPERIMENTO</span></div>
+      <p class="eyebrow">PROJETOS &amp; ESTUDOS</p>
+      <h1>Construindo, testando<br>e <span class="highlight-text">aprendendo.</span></h1>
+      <p class="page-lead">Um espaço para apresentar projetos acadêmicos, exercícios práticos e ideias desenvolvidas durante minha trajetória em tecnologia.</p>
+      <div class="page-hero-footer"><span>PORTFÓLIO DE PROJETOS</span><span>ROLE PARA EXPLORAR ↓</span></div>
+    </section>
+
+    <section class="section-wrap portfolio-section">
+      <div class="portfolio-toolbar">
+        <div>
+          <span class="eyebrow">GALERIA</span>
+          <p>Projetos e estudos em desenvolvimento, organização e redes.</p>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filtrar projetos">
+          <button class="filter-button is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-button" type="button" data-filter="logica" aria-pressed="false">Outros projetos</button>
+        </div>
+      </div>
+
+      <div class="project-grid portfolio-grid">
+        <article class="project-card portfolio-card" data-category="web">
+          <div class="project-visual">
+            <img class="project-image" src="cadusuario.png" alt="Tela do projeto de cadastro com consulta de CEP" loading="lazy">
+            <span class="visual-label">01 / CADASTRO COM CEP</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-type">01 — FORMULÁRIO / WEB</span>
+              <h2>Cadastro com CEP</h2>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+          <p class="project-summary">Sistema de cadastro com busca automática de endereço por CEP, reduzindo erros na digitação e tornando o preenchimento mais rápido e intuitivo.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <details class="project-details">
+            <summary>Conheça o processo <span aria-hidden="true">＋</span></summary>
+            <div>
+              <p>O projeto foi pensado para facilitar a entrada de dados em um formulário, utilizando consulta por CEP para preencher automaticamente informações como rua, bairro, cidade e estado. A ideia foi melhorar a experiência do usuário e reduzir inconsistências no cadastro.</p>
+              <a class="text-link" href="contato.html">Conversar sobre o projeto <span aria-hidden="true">→</span></a>
+            </div>
+          </details>
+          <!-- Fim do projeto 01 -->
+        </article>
+
+        <article class="project-card portfolio-card" data-category="logica">
+          <div class="project-visual">
+            <img class="project-image" src="trello.png" alt="Quadro de organização do sistema de gestão de estoque" loading="lazy">
+            <span class="visual-label">02 / GESTÃO DE ESTOQUE</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-type">02 — ORGANIZAÇÃO / PRODUTIVIDADE</span>
+              <h2>Gestão de estoque</h2>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+          <p class="project-summary">Planejamento de um sistema de controle de estoque, com organização por etapas, acompanhamento de tarefas e priorização do fluxo de trabalho.</p>
+          <div class="project-tags"><span>Trello</span><span>Gestão</span><span>Organização</span></div>
+          <details class="project-details">
+            <summary>Conheça o processo <span aria-hidden="true">＋</span></summary>
+            <div>
+              <p>O fluxo foi estruturado em listas e cartões para visualizar cada etapa do processo, desde o recebimento do material até o controle do estoque e a finalização das tarefas. Essa organização ajuda a acompanhar pendências, definir prioridades e manter o controle das movimentações de forma visual.</p>
+              <a class="text-link" href="contato.html">Conversar sobre o projeto <span aria-hidden="true">→</span></a>
+            </div>
+          </details>
+          <!-- Fim do projeto 02-->
+        </article>
+
+        <article class="project-card portfolio-card" data-category="logica">
+          <div class="project-visual">
+            <img class="project-image" src="cisco.png" alt="Topologia de rede simulada no Cisco Packet Tracer" loading="lazy">
+            <span class="visual-label">03 / TOPOLOGIA DE REDE</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-type">03 — REDES / INFRAESTRUTURA</span>
+              <h2>Topologia de rede</h2>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+          <p class="project-summary">Modelo de rede com computadores, servidores e impressoras conectados a um equipamento central, simulando comunicação, compartilhamento e infraestrutura básica.</p>
+          <div class="project-tags"><span>Cisco Packet Tracer</span><span>Redes</span><span>Infraestrutura</span></div>
+          <details class="project-details">
+            <summary>Conheça o processo <span aria-hidden="true">＋</span></summary>
+            <div>
+              <p>A estrutura foi montada para entender como os dispositivos se conectam em uma rede e como a comunicação ocorre entre eles. O estudo foi voltado para conceitos de roteamento, endereçamento e organização da infraestrutura, essenciais para o funcionamento de sistemas em rede.</p>
+              <a class="text-link" href="contato.html">Conversar sobre o projeto <span aria-hidden="true">→</span></a>
+            </div>
+          </details>
+          <!-- Fim do projeto 03 -->
+        </article>
+
+        <article class="project-card portfolio-card" data-category="logica">
+          <div class="project-visual">
+            <img class="project-image" src="mercado.png" alt="Projeto de gestão e organização de supermercado" loading="lazy">
+            <span class="visual-label">04 / MERCADO</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-type">04 — ORGANIZAÇÃO / MERCADO</span>
+              <h2>Gestão de mercado</h2>
+            </div>
+            <span class="project-year">2024</span>
+          </div>
+          <p class="project-summary">Projeto focado em organização de um mercado, com visual de estrutura, controle de itens e planejamento mais eficiente para o cotidiano de vendas.</p>
+          <div class="project-tags"><span>Mercado</span><span>Organização</span><span>Planejamento</span></div>
+          <details class="project-details">
+            <summary>Conheça o processo <span aria-hidden="true">＋</span></summary>
+            <div>
+              <p>Este projeto foi pensado para representar a organização de um ambiente de mercado, demonstrando como o controle de produtos, classificação e visualização das áreas podem facilitar a rotina e melhorar o atendimento. A ideia principal foi mostrar uma estrutura funcional com prática e clareza.</p>
+              <a class="text-link" href="contato.html">Conversar sobre o projeto <span aria-hidden="true">→</span></a>
+            </div>
+          </details>
+          <!-- Fim do projeto 04-->
+        </article>
+      </div>
+
+       
+    </section>
+
+    <section class="closing-banner">
+      <div class="closing-inner">
+        <span class="closing-star">✳</span>
+        <div>
+          <p class="eyebrow">TODO PROJETO COMEÇA COM UMA CONVERSA</p>
+          <h2>Tem um desafio<br><span>interessante?</span></h2>
+        </div>
+        <a class="button button-light" href="contato.html">Vamos conversar <span aria-hidden="true">↗</span></a>
+        <span class="closing-decoration">PORTNOVO · ADS</span>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">P<span>.</span></span><span class="brand-name">PORTFÓLIO<span>TECNOLOGIA &amp; IDEIAS</span></span></a><p>Feito com curiosidade e vontade de aprender.</p><div class="footer-right"><span>© <span data-year></span> · PORTFÓLIO PESSOAL</span><a href="contato.html">CONTATO ↗</a></div></div></footer>
+</body>
+</html>
